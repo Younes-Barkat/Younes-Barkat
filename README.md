@@ -10,7 +10,7 @@ If there's a boring task, I’m most likely to write a script to Automate it. �
 
 My main tech stack is **python, tensorflow, scikit-learn, pytorch, and opencv.** 🐍
 
-My favorite tools are **pycharm, vscode, colab, and latex.** 🛠️
+My favorite tools are **pycharm, vscode, colab, and jupyter notebook.** 🛠️
 
 Currently, I'm searching for the **One Piece** in Artificial Intelligence that will make life easier. 🌊
 
